@@ -41,8 +41,8 @@ scene.onOverlapTile(SpriteKind.Player, assets.tile`myTile2`, function (sprite, l
     tiles.setWallAt(tiles.getTileLocation(54, 10), false)
 })
 scene.onOverlapTile(SpriteKind.Player, sprites.swamp.swampTile0, function (sprite, location) {
-    if (Math.percentChance(1)) {
-        info.changeScoreBy(50)
+    if (Math.percentChance(10)) {
+        info.changeScoreBy(10)
     }
 })
 let 캐릭터: Sprite = null
